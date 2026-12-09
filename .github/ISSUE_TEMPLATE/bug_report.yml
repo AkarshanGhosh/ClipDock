@@ -1,0 +1,31 @@
+name: Bug report
+description: Something in ClipDock is not working
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Tell us what you did and what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: version
+    attributes:
+      label: ClipDock version
+      description: Shown in the app's footer, for example v1.2.0
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 23H2
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (optional)
+      description: "Settings > Help > Data folder > clipdock.log"

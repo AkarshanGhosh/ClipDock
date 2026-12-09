@@ -9,20 +9,41 @@ INSTALL (about 1 minute)
        version is installed in its place (your history and settings are kept).
   3. Done! Open "ClipDock" from your Desktop or Start menu.
 
-HOW TO USE
-  - Copy anything (Ctrl+C) - it appears in ClipDock.
-  - Click an item to paste it at your cursor, in any app.
-  - MOVE: drag the window from any empty spot (or drag an item).
-  - RESIZE: drag any edge or corner. Size and position are remembered.
-  - NAME: click the pencil on an item, type a name, press Enter.
-    Search then finds items by their text OR their name.
-  - DAY / NIGHT: click the sun/moon button in the header.
-  - Hover any button to see what it does.
+QUICK START
+  Ctrl+Alt+V      show / hide ClipDock from any app (change it in Settings)
+  Up / Down       move through items          Enter        paste the selected item
+  1 - 9           paste that item             Shift+Enter  paste as plain text
+  type            search                      Tab          switch tab
+  F2 rename       Del delete                  Esc          close
+
+  Right-click an item (or click the three dots) for: paste as UPPERCASE /
+  lowercase / Title Case / one line, open link, write e-mail, pretty-print JSON,
+  rename, pin, save as snippet.
+
+PASTE STACK
+  Click the stack button in the header, copy several things, then press
+  Ctrl+Alt+N to paste them back one at a time, in order.
+
+SNIPPETS
+  Snippets tab > New snippet. Use variables: {date} {time} {datetime} {weekday}
+  {clipboard} {user}, or {date:%d/%m/%Y} for a custom format. Folders group them.
+
+MOVE / RESIZE / LOOK
+  Drag from any empty spot to move. Drag any edge or corner to resize.
+  Gear button = Settings: hotkeys, theme, accent colour, opacity, text size,
+  history size, start with Windows, tray behaviour, backup and sync.
+
+BACKUP AND SYNC
+  Settings > Backup & sync: Export / Import a backup file, or pick a OneDrive
+  (or Dropbox) folder to share your history between PCs. (Images stay on one PC.)
+
+FEEDBACK
+  Click the envelope button in ClipDock: it opens a pre-filled GitHub issue.
 
 UPDATE
-  Download the newest zip and run install_shortcut.bat again. It replaces the
-  old version and keeps your history. (ClipDock also tells you when an update
-  is available: look for "Update v1.x.x" in its header.)
+  ClipDock tells you when an update exists: click "Update vX" and choose
+  "Install now" - it downloads, verifies and installs itself, keeping your
+  history. You can also run install_shortcut.bat from a newer zip.
 
 UNINSTALL
   Run uninstall_clipdock.bat (also saved in %LOCALAPPDATA%\ClipDock).

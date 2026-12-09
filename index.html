@@ -25,6 +25,7 @@
       <a href="#how">How it works</a>
       <a href="#changelog">What's new</a>
       <a href="#faq">Help</a>
+      <a href="#feedback">Feedback</a>
       <a class="pill-btn" data-download href="downloads/ClipDock-latest.zip">Download</a>
     </div>
   </div>
@@ -77,15 +78,21 @@
         <p class="sub">Everything you copy stays one click away, without ever getting in your way.</p>
       </div>
       <div class="features">
-        <div class="feat reveal"><div class="ico">🖱️</div><h3>Click to paste</h3><p>Click any copied item and it pastes right at your cursor, in whichever app you were using.</p></div>
-        <div class="feat reveal"><div class="ico">📌</div><h3>Docked above the taskbar</h3><p>Always on top, always in reach. Drag it anywhere, or collapse it to a slim bar.</p></div>
-        <div class="feat reveal"><div class="ico">🎯</div><h3>Never steals focus</h3><p>Your text cursor stays exactly where you left it while you click around ClipDock.</p></div>
-        <div class="feat reveal"><div class="ico">🔍</div><h3>Search your history</h3><p>Copied something an hour ago? Type a few letters and find it instantly.</p></div>
-        <div class="feat reveal"><div class="ico">⭐</div><h3>Pin your favourites</h3><p>Star the snippets you reuse daily. Pinned items are never auto-deleted.</p></div>
-        <div class="feat reveal"><div class="ico">🔒</div><h3>Private by design</h3><p>Your history is saved only on your own PC. No account, no cloud, no tracking.</p></div>
-        <div class="feat reveal"><div class="ico">🏷️</div><h3>Name your clips</h3><p>Give any item a name, like “Work email”, then find it later by typing that name.</p></div>
-        <div class="feat reveal"><div class="ico">🌗</div><h3>Day &amp; night mode</h3><p>Switch between a light and a dark look with one click. ClipDock remembers your choice.</p></div>
-        <div class="feat reveal"><div class="ico">↔️</div><h3>Move &amp; resize freely</h3><p>Drag it from anywhere, stretch it from any edge or corner, and it stays where you put it.</p></div>
+        <div class="feat reveal"><div class="ico">🖱️</div><h3>Click to paste</h3><p>Click any copied item and it lands at your cursor, in whichever app you were using. ClipDock never steals your focus.</p></div>
+        <div class="feat reveal"><div class="ico">⌨️</div><h3>Global hotkey &amp; keyboard mode</h3><p>Press a hotkey from any app, use ↑↓ and Enter or 1–9 to paste, and just type to search. No mouse needed.</p></div>
+        <div class="feat reveal"><div class="ico">✨</div><h3>Smart paste</h3><p>Paste as UPPERCASE, lowercase, Title Case or one line. Open links, write e-mails, pretty-print JSON, all from the right-click menu.</p></div>
+        <div class="feat reveal"><div class="ico">📚</div><h3>Paste stack</h3><p>Copy five things in a row, then paste them back one by one in order with a single hotkey. Perfect for forms.</p></div>
+        <div class="feat reveal"><div class="ico">🖼️</div><h3>Images &amp; files too</h3><p>Screenshots and copied files are kept with thumbnails and paste back exactly as they were.</p></div>
+        <div class="feat reveal"><div class="ico">🧩</div><h3>Snippets with variables</h3><p>Save reusable text with {date}, {time} or {clipboard} that fills itself in. Organise it in folders.</p></div>
+        <div class="feat reveal"><div class="ico">🏷️</div><h3>Name, search &amp; filter</h3><p>Give clips names like “Work email”, search by text or name, and filter by the app they came from.</p></div>
+        <div class="feat reveal"><div class="ico">⚙️</div><h3>Settings that feel like an app</h3><p>Tray icon, start with Windows, opacity, text size, accent colour and a day/night mode, all in one panel.</p></div>
+        <div class="feat reveal"><div class="ico">☁️</div><h3>Backup &amp; sync</h3><p>Export your history, or point ClipDock at a OneDrive folder to share it between your PCs.</p></div>
+        <div class="feat reveal"><div class="ico">🔔</div><h3>One-click updates</h3><p>ClipDock tells you when a new version is out and installs it for you, keeping your history.</p></div>
+        <div class="feat reveal"><div class="ico">↔️</div><h3>Move &amp; resize freely</h3><p>Drag from anywhere, stretch from any edge or corner. It remembers where you put it.</p></div>
+        <div class="feat reveal"><div class="ico">📤</div><h3>Export anything</h3><p>Save your history, pinned items, snippets or paste stack as a CSV, Excel, Word or text file.</p></div>
+        <div class="feat reveal"><div class="ico">🧮</div><h3>Smart copy</h3><p>Copy a range from Excel or a selection from Word: paste it back and the table or formatting is still there.</p></div>
+        <div class="feat reveal"><div class="ico">🔐</div><h3>Encrypted download</h3><p>The app's code ships bundled and encrypted, not as plain, readable .py files.</p></div>
+        <div class="feat reveal"><div class="ico">🔒</div><h3>Private by design</h3><p>Your history stays on your PC. No account, no cloud unless you choose a sync folder, no tracking.</p></div>
       </div>
     </div>
   </section>
@@ -104,6 +111,19 @@
         <div class="step reveal"><div class="num">3</div><h3>Copy &amp; click</h3><p>Copy as usual with Ctrl+C. Click an item in ClipDock to paste it at your cursor.</p></div>
       </div>
       <p class="alt-dl reveal">Prefer a single file? <a href="downloads/ClipDock-Setup.bat" download>Download <b>ClipDock-Setup.bat</b></a>. It downloads the latest ClipDock and installs everything, Python included.</p>
+
+      <div class="term reveal" id="terminal">
+        <h3>Install from the terminal</h3>
+        <p>Open <b>Command Prompt</b> or <b>PowerShell</b> and paste one line:</p>
+        <div class="code"><span class="tag">Command Prompt</span><code id="cmd-cmd"></code><button class="copy" data-copy="#cmd-cmd" aria-label="Copy command">Copy</button></div>
+        <div class="code"><span class="tag">PowerShell</span><code id="cmd-ps"></code><button class="copy" data-copy="#cmd-ps" aria-label="Copy command">Copy</button></div>
+        <details class="verify">
+          <summary>Verify your download (SHA-256)</summary>
+          <p>After downloading, run <code>certutil -hashfile ClipDock-v<span class="ver"></span>.zip SHA256</code> and compare it with:</p>
+          <div class="code"><span class="tag">v<span class="ver"></span></span><code id="sha"></code><button class="copy" data-copy="#sha" aria-label="Copy checksum">Copy</button></div>
+          <p class="small">All checksums: <a href="downloads/checksums.txt">checksums.txt</a> · <a class="gh-releases" href="#" target="_blank" rel="noopener">every release on GitHub</a></p>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -140,6 +160,41 @@
     </div>
   </section>
 
+  <!-- ================= FEEDBACK ================= -->
+  <section id="feedback">
+    <div class="wrap">
+      <div class="center reveal">
+        <span class="eyebrow">Feedback</span>
+        <h2>Tell us what you think</h2>
+        <p class="sub">No sign-in needed. Your message goes straight to the developer. Every idea shapes the next release.</p>
+      </div>
+      <form class="fb reveal" id="fb-form" novalidate>
+        <div class="chips" role="radiogroup" aria-label="Type of feedback">
+          <button type="button" class="chip on" data-type="idea">💡 Idea</button>
+          <button type="button" class="chip" data-type="bug">🐞 Problem</button>
+          <button type="button" class="chip" data-type="love">❤️ Love it</button>
+          <button type="button" class="chip" data-type="question">❓ Question</button>
+        </div>
+        <label for="fb-msg">Your message</label>
+        <textarea id="fb-msg" rows="5" maxlength="3000" placeholder="What would make ClipDock better for you?"></textarea>
+        <label for="fb-mail">E-mail <span class="opt">(optional, only if you want a reply)</span></label>
+        <input id="fb-mail" type="email" autocomplete="email" placeholder="you@example.com">
+        <input type="text" id="fb-hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0">
+        <div class="fb-row">
+          <button class="btn btn-primary" id="fb-send" type="submit">Send feedback</button>
+          <span class="fb-note" id="fb-note" role="status" aria-live="polite"></span>
+        </div>
+        <div class="fb-done" id="fb-done" hidden>
+          <div class="tick-big">✓</div>
+          <h3>Thank you!</h3>
+          <p>Your feedback was sent. We read every message.</p>
+          <button type="button" class="btn btn-ghost" id="fb-again">Send another</button>
+        </div>
+      </form>
+      <p class="alt-dl reveal">Want to see what others suggested, or vote? Visit the <a class="gh-discuss" href="#" target="_blank" rel="noopener">community board</a> or <a class="gh-issue" href="#" target="_blank" rel="noopener">open a GitHub issue</a>.</p>
+    </div>
+  </section>
+
   <!-- ================= CTA ================= -->
   <div class="wrap">
     <div class="band reveal">
@@ -168,6 +223,7 @@
   <button id="toast-close" aria-label="Close" style="background:none;border:0;color:#9aa0b0;font-size:1.3rem;cursor:pointer">×</button>
 </div>
 
+<script src="config.js"></script>
 <script src="version.js"></script>
 <script src="app.js"></script>
 </body>

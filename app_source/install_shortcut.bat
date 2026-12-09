@@ -2,6 +2,8 @@
 setlocal EnableExtensions
 cd /d "%~dp0"
 title ClipDock installer
+set "SILENT="
+if /i "%~1"=="/silent" set "SILENT=1"
 
 set "INSTALL=%LOCALAPPDATA%\ClipDock"
 set "START=%APPDATA%\Microsoft\Windows\Start Menu\Programs"
@@ -41,7 +43,7 @@ echo.
 echo       Could not install Python automatically ^(no internet, or it was blocked^).
 echo       Please install it yourself from https://www.python.org/downloads/
 echo       and tick "Add python.exe to PATH", then run this installer again.
-pause
+if not defined SILENT pause
 exit /b 1
 
 :python_ok
@@ -83,6 +85,8 @@ mkdir "%INSTALL%" >nul 2>nul
 copy /y "clipdock.pyw" "%INSTALL%\clipdock.pyw" >nul
 if errorlevel 1 goto :copy_failed
 copy /y "clipdock.ico" "%INSTALL%\clipdock.ico" >nul
+if exist "clipdock.dat" copy /y "clipdock.dat" "%INSTALL%\clipdock.dat" >nul
+for %%F in (cd_*.py) do copy /y "%%F" "%INSTALL%\%%F" >nul
 if exist "uninstall_clipdock.bat" copy /y "uninstall_clipdock.bat" "%INSTALL%\uninstall_clipdock.bat" >nul
 
 echo       Creating Desktop and Start menu shortcuts...
@@ -121,6 +125,7 @@ if defined HAD_OLD echo   If an old ClipDock window was open, close it with the 
 echo.
 echo   To uninstall later, run:  %INSTALL%\uninstall_clipdock.bat
 echo.
+if defined SILENT exit /b 0
 if defined SHORTCUT_OK timeout /t 8 >nul
 if not defined SHORTCUT_OK pause
 exit /b 0
@@ -129,7 +134,7 @@ exit /b 0
 echo.
 echo Could not copy files to %INSTALL%
 echo Close ClipDock if it is open and try again.
-pause
+if not defined SILENT pause
 exit /b 1
 
 
@@ -182,7 +187,7 @@ exit /b 0
 :stop_clipdock
 powershell -NoProfile -Command "Get-CimInstance Win32_Process | Where-Object { ($_.Name -match '^pythonw?\.exe$' -and $_.CommandLine -like '*clipdock.pyw*') -or $_.Name -eq 'ClipDock.exe' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force }" >nul 2>nul
 taskkill /f /im ClipDock.exe >nul 2>nul
-timeout /t 1 >nul
+ping -n 2 127.0.0.1 >nul
 exit /b 0
 
 :remove_shortcuts

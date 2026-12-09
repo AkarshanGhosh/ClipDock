@@ -5,8 +5,8 @@ window.CLIPDOCK_CONFIG = {
   //  2. Paste the key between the quotes. It is meant to be public, so it is safe in this file.
   //  Until a key is set, the form opens a pre-filled GitHub issue instead.
   feedbackKey: "",
-  // Optional: if no key is set and this is filled in, the form opens the visitor's e-mail app instead.
-  feedbackEmail: "",
+  // Used until a Web3Forms key is set above: the form opens the visitor's e-mail app, addressed to you.
+  feedbackEmail: "akarshanghosh28@gmail.com",
   // Your GitHub repository (used for issues, discussions and the releases link).
   repo: "AkarshanGhosh/ClipDock"
 };

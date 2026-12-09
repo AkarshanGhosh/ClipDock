@@ -1,7 +1,17 @@
 {
   "app": "ClipDock",
-  "latest": "1.2.0",
+  "latest": "1.3.0",
   "releases": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-09",
+      "notes": [
+        "Export your history, pinned items, snippets or paste stack as CSV, Excel, Word or plain text",
+        "The feedback button now e-mails the developer directly (Gmail or your mail app), as well as GitHub",
+        "Smart copy: a copied Excel range or Word selection pastes back with its original table and formatting",
+        "The app's code is bundled and encrypted in the download, instead of shipped as plain .py files"
+      ]
+    },
     {
       "version": "1.2.0",
       "date": "2026-11-27",
@@ -49,9 +59,9 @@
       ]
     }
   ],
-  "released": "2026-11-27",
-  "size_bytes": 69463,
-  "sha256": "c4ee76b16820103fbf76a37359dd774c2d0d7e0d81e3eb3b1e41ab7b73f2df0e",
+  "released": "2026-12-09",
+  "size_bytes": 197825,
+  "sha256": "40f3c6ed5a80f978bd90a919a4f02838c777cbecc1dca7e2f467a4d3d4ed1f12",
   "download": "downloads/ClipDock-latest.zip",
   "setup": "downloads/ClipDock-Setup.bat",
   "site_url": "",
